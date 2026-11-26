@@ -40,7 +40,7 @@ public class DifferenceArraysArrayLists {
         }
         System.out.println(" ");
 
-        // Size of array before replacing Maria
+        // Display the size of the ArrayList before removing Maria.
         System.out.println("ArrayList size before removal: " + studentList.size());
 
         // Removing a student reduces the list size.
